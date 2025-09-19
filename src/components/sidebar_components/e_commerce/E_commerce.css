@@ -1,0 +1,679 @@
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+.sidebar.open {
+  background-color: #1C2536;
+  transition: 0.8s;
+  width: 77%;
+  height: 230vh;
+}
+
+.sidebar.closed {
+  width: 80px;
+  transition: 0.8s;
+  background-color: #1C2536;
+  height: 225vh;
+}
+
+
+.sidebar {  
+  
+  padding: 20px 20px;
+}
+
+.side_bar {
+  
+  border-radius: 20px;
+  /* width: 17%; */
+  /* background-color: #1c2536; */
+  
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-left: -2
+  px;
+}
+
+.menu,
+.support {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  margin-bottom: 32px;
+}
+
+.sidebar_items {
+  width: 200px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9DA4AE;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+/* .sidebar_items:hover {
+  
+  color: #fff;
+  background-color: #5932EA;
+  border-radius: 10px;
+  transition: 0.5s;
+} */
+
+/* .sidebar.closed .sidebar_items {
+  width: 60px;
+  color: #fff;
+  background-color: #5932EA;
+  border-radius: 10px;
+  transition: 0.8s;
+} */
+
+.icon {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.text {
+  font-size: 16px;
+  margin-top: -5px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-left: 7px;
+}
+
+.arrow {
+  font-size: 20px;
+  margin-left: 10px;
+  color: #9DA4AE;
+}
+
+
+
+.e_commerce {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.e_commerce .header {
+  padding: 16px 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.e_commerce .header .header_logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.e_commerce .main_header .e_commerce_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 20px;
+}
+
+.e_commerce .main_header .e_commerce_header h2 {
+  font-weight: 700;
+  font-style: bold;
+  font-size: 30px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .main_header .e_commerce_header button {
+  width: 100px;
+  height: 40px;
+  background-color: #6366F1;
+  color: #fff;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: 15px;
+}
+
+.e_commerce .e_commerce_stars .today_stars .today_h3 {
+  font-weight: 700;
+  color: #111927;
+  font-style: bold;
+  margin-left: 35px;
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box1 {
+  width: 30%;
+  height: 100px;
+  background-color: #FEF3F2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box1 .text h3 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box1 .text p {
+  font-weight: 700;
+  font-size: 22px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box2 */
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box2 {
+  width: 30%;
+  height: 100px;
+  background-color: #FFFAEB;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box2 .text h3 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box2 .text p {
+  font-weight: 700;
+  font-size: 22px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box3 */
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box3 {
+  width: 30%;
+  height: 100px;
+  background-color: #F0FDF9;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 20px;
+  padding-left: 20px;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box3 .text h3 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+}
+
+.e_commerce .e_commerce_stars .today_stars .box_stats .box3 .text p {
+  font-weight: 700;
+  font-size: 22px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .today_stars .mui_chart h3 {
+  font-weight: 700;
+  color: #111927;
+  font-style: bold;
+  margin-left: 35px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .today_stars .mui_chart .line_chart {
+  margin-left: 20px;
+}
+
+.e_commerce .e_commerce_stars {
+  display: flex;
+  align-items: baseline;
+}
+
+.e_commerce .e_commerce_stars .selling_products {
+  width: 50%;
+}
+
+.header_selling {
+  position: relative; /* ichidagi absolute elementlar uchun */
+  display: flex;
+  align-items: center;
+  gap: 8px; /* h3 bilan rasm orasidagi bo‘shliqni kichraytirdik */
+  margin-top: 55px;
+  margin-left: 40px;
+  margin-right: 10px; /* umumiy o‘ngdan 10px bo‘shliq */
+  flex-wrap: nowrap;
+}
+
+.header_selling h3 {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-right: 70px; /* more rasmiga joy qoldirish uchun */
+}
+
+.header_selling img {
+  position: absolute;
+  right: 10px; /* ekranning o‘ngidan 10px */
+  flex: 0 0 auto;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box1 {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+  margin-top: 21px;;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box1 .h3_h4 h3 {
+  width: 50px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 20px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box1 .h3_h4 h4 {
+  font-weight: 400;
+  font-size: 16px;
+  color: #6C737F;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box1 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box1 p span {
+  color: #10B981;
+}
+
+/* box2 */
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box2 {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+  margin-top: 21px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box2 .h3_h4 h3 {
+  width: 50px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 20px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box2 .h3_h4 h4 {
+  font-weight: 400;
+  font-size: 16px;
+  color: #6C737F;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box2 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box2 p span {
+  color: #10B981;
+}
+
+
+/* box3 */
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box3 {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+  margin-top: 21px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box3 .h3_h4 h3 {
+  width: 50px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 20px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box3 .h3_h4 h4 {
+  font-weight: 400;
+  font-size: 16px;
+  color: #6C737F;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box3 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box3 p span {
+  color: #10B981;
+}
+
+/* box4 */
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box4 {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+  margin-top: 21px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box4 .h3_h4 h3 {
+  width: 50px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 20px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box4 .h3_h4 h4 {
+  font-weight: 400;
+  font-size: 16px;
+  color: #6C737F;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box4 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box4 p span {
+  color: #10B981;
+}
+
+/* box5 */
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box5 {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+  margin-top: 21px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box5 .h3_h4 h3 {
+  width: 50px;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 20px;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box5 .h3_h4 h4 {
+  font-weight: 400;
+  font-size: 16px;
+  color: #6C737F;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box5 p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .h_box5 p span {
+  color: #10B981;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .see_button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  margin-left: 300px;
+  cursor: pointer;
+}
+
+.e_commerce .e_commerce_stars .selling_products .health_boxes .see_button button {
+  background-color: #fff;
+  border: none;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.e_commerce .mui_map {
+  display: flex;
+}
+
+.e_commerce .mui_map .mui_chart .mui_chart_header h3 {
+  margin-left: 45px;
+  margin-top: 25px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main {
+  display: flex;
+  align-items: center;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main img {
+  margin-left: 45px;
+  margin-top: 85px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country {
+  margin-top: -15px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .total_h2 {
+  font-weight: 400;
+  color: #6C737F;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.total_h3 {
+  font-weight: 700;
+  font-size: 23px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box1 {
+  display: flex;
+  align-items: center;
+  margin-left: -65px;
+  margin-top: -50px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box1 .c_box1_img {
+  position: relative;
+  top: -10px;
+  left: 20px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box1 .line_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box1 .line_img h4 {
+  position: relative;
+  top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  left: -15px;
+  font-weight: 400;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box1 p {
+  margin-left: 10px;
+  margin-top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box2 */
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box2 {
+  display: flex;
+  align-items: center;
+  margin-left: -65px;
+  margin-top: -50px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box2 .c_box2_img {
+  position: relative;
+  top: -10px;
+  left: 20px;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box2 .line_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box2 .line_img h4 {
+  position: relative;
+  top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  left: -40px;
+  font-weight: 400;
+}
+
+.e_commerce .mui_map .mui_chart .mui_main .mui_country .country_boxes .c_box2 p {
+  margin-left: 10px;
+  margin-top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box3 */
+
+.country_boxes .c_box3 {
+  display: flex;
+  align-items: center;
+  margin-left: -65px;
+  margin-top: -50px;
+}
+
+.country_boxes .c_box3 .c_box3_img {
+  position: relative;
+  top: -10px;
+  left: 20px;
+}
+
+.country_boxes .c_box3 .line_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.country_boxes .c_box3 .line_img h4 {
+  position: relative;
+  top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  left: -2px;
+  font-weight: 400;
+}
+
+.country_boxes .c_box3 p {
+  margin-left: 10px;
+  margin-top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box4 */
+
+.country_boxes .c_box4 {
+  display: flex;
+  align-items: center;
+  margin-left: -65px;
+  margin-top: -50px;
+}
+
+.country_boxes .c_box4 .c_box4_img {
+  position: relative;
+  top: -10px;
+  left: 20px;
+}
+
+.country_boxes .c_box4 .line_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.country_boxes .c_box4 .line_img h4 {
+  position: relative;
+  top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  left: -28px;
+  font-weight: 400;
+}
+
+.country_boxes .c_box4 p {
+  margin-left: 10px;
+  margin-top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* box5 */
+
+.country_boxes .c_box5 {
+  display: flex;
+  align-items: center;
+  margin-left: -65px;
+  margin-top: -50px;
+}
+
+.country_boxes .c_box5 .c_box5_img {
+  position: relative;
+  top: -10px;
+  left: 20px;
+}
+
+.country_boxes .c_box5 .line_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.country_boxes .c_box5 .line_img h4 {
+  position: relative;
+  top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  left: -33px;
+  font-weight: 400;
+}
+
+.country_boxes .c_box5 p {
+  margin-left: 10px;
+  margin-top: 70px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}

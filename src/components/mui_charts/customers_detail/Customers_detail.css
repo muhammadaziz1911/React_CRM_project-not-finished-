@@ -1,0 +1,83 @@
+.customer_detail .cd_header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-left: 24px;
+  cursor: pointer;
+}
+
+.customer_h3 {
+  margin-top: -5px;
+  font-weight: 600;
+}
+
+.cd_main {
+  padding: 20px 20px;
+}
+
+.cd_main .main_boxes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cd_main .main_boxes .box1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cd_main .main_boxes .box1 .miron_text h3 {
+  font-weight: 600;
+  font-size: 33px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.cd_main .main_boxes .box1 .miron_text h4 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+}
+
+.cd_main .main_boxes .box1 .miron_text h4 span {
+  background-color: #1119271F;
+  border-radius: 16px;
+  padding: 2px 5px;
+}
+
+/* box2 */
+
+.cd_main .main_boxes .box1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cd_main .main_boxes .box1 .edit_button {
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  font-size: 16px;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cd_main .main_boxes .box1 .action_button {
+  padding: 10px 15px;
+  background-color: #6366F1;
+  border: none;
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.mui_main {
+  padding: 20px 0px;
+}

@@ -1,0 +1,192 @@
+
+
+.security .change_password {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.security .change_password h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.security .change_password input {
+  width: 40%;
+  text-indent: 10px;
+  height: 30px;
+  border: 1px solid #E5E7EB;
+}
+
+.security .change_password button {
+  font-weight: 600;
+  font-size: 14px;
+  color: #6366F1;
+  border: none;
+  background-color: #fff;
+  cursor: pointer;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.security .multi_factor {
+  margin-top: 90px;
+}
+
+.security .multi_factor h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.app_box1 .icon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 30px;
+}
+
+.app_box1 .icon .icon_h4 {
+  padding-top: 5px;
+}
+
+.app_box1 .icon h4 {
+  color: #F04438;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.app_box1 .icon .icon2_h4 {
+  font-size: 16px;
+}
+
+.app_box1 .app h4 {
+  font-weight: 700;
+  font-size: 15px;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.app_box1 .text_p p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-bottom: 30px;
+}
+
+.app_box1 button {
+  padding: 10px 25px;
+  color: #2c2ecce2;
+  border: 1px solid #6366F180;
+  border-radius: 12px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.app_boxes {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* app_box2 */
+
+.app_box2 .icon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 30px;
+}
+
+.app_box2 .icon .icon_h4 {
+  padding-top: 5px;
+}
+
+.app_box2 .icon h4 {
+  color: #F04438;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.app_box2 .icon .icon2_h4 {
+  font-size: 16px;
+}
+
+.app_box2 .app h4 {
+  font-weight: 700;
+  font-size: 15px;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.app_box2 .text_p p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-bottom: 30px;
+}
+
+.app_box2 button {
+  padding: 10px 25px;
+  color: #2c2ecce2;
+  border: 1px solid #6366F180;
+  border-radius: 12px;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.login_history {
+  margin-top: 100px;
+}
+
+.login_history .history_header h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.login_history .history_header h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-bottom: 20px;
+}
+
+.login_type {
+  
+  display: flex;
+  align-items: baseline;
+  flex-direction: column;
+}
+
+.login_type .type_header {
+  width: 80%;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: #f8f9fa; */
+}
+
+.login_type .type_header h3 {
+  font-weight: 600;
+  font-size: 12px;
+  color: #2F3746;
+}
+
+.login_type .credit_login1 {
+  width: 83%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.login_type .credit_login1 h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #111927;
+}

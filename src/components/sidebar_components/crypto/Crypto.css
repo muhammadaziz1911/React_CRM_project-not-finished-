@@ -1,0 +1,363 @@
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+.sidebar.open {
+  background-color: #1C2536;
+  transition: 0.8s;
+  width: 99%;
+  
+}
+
+.sidebar.closed {
+  width: 80px;
+  transition: 0.8s;
+  background-color: #1C2536;
+}
+
+
+.sidebar {  
+  height: 222vh;
+  padding: 20px 20px;
+}
+
+.side_bar {
+  
+  border-radius: 20px;
+  /* width: 17%; */
+  /* background-color: #1c2536; */
+  
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-left: -2
+  px;
+}
+
+.menu,
+.support {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  margin-bottom: 32px;
+}
+
+.sidebar_items {
+  width: 200px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9DA4AE;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+/* .sidebar_items:hover {
+  
+  color: #fff;
+  background-color: #5932EA;
+  border-radius: 10px;
+  transition: 0.5s;
+} */
+
+/* .sidebar.closed .sidebar_items {
+  width: 60px;
+  color: #fff;
+  background-color: #5932EA;
+  border-radius: 10px;
+  transition: 0.8s;
+} */
+
+.icon {
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+.text {
+  font-size: 16px;
+  margin-top: -5px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-left: 7px;
+}
+
+.arrow {
+  font-size: 20px;
+  margin-left: 10px;
+  color: #9DA4AE;
+}
+
+.crypto {
+  width: 100%;
+}
+
+.crypto .header {
+  padding: 16px 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.crypto .header .header_logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header_main .crypto_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 20px;
+}
+
+.header_main .crypto_top h2 {
+  font-weight: 600;
+  font-size: 33px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header_main .crypto_top button {
+  width: 137px;
+  height: 40px;
+  background-color: #6366F1;
+  border-radius: 12px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+.header_main .crypto_top button span {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.crypto_card {
+  padding: 20px 20px;
+}
+
+.crypto_card {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.crypto_card .crypto_line {
+  width: 120%;
+}
+
+.crypto_card .visa_img img {
+  width: 400px;
+  height: 240px;
+  margin-top: 10px;
+  
+}
+
+.crypto_pie {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.crypto_pie .balance_pie {
+  margin-top: -20px;
+  margin-left: 30px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  flex: 2;
+  box-shadow: 0px 0px 0px 0.5px #00000008;
+  box-shadow: 0px 5px 22px 0px #0000000A;
+  border-radius: 20px;
+}
+
+.crypto_pie .balance_pie .current_text h2 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.crypto_pie .balance_pie .current_text h3 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+}
+
+.crypto_pie .operation_chart {
+  flex: 1;
+  padding: 0px 20px;
+}
+
+.crypto_pie .balance_pie .bitcoin_text {
+  position: relative;
+  top: 90px;
+  left: 220px;
+}
+
+.crypto_pie .balance_pie .bitcoin_text h3 {
+  font-weight: 400;
+  font-size: 18px;
+  color: #555b65;
+}
+
+.crypto_pie .balance_pie .bitcoin_text p {
+  font-weight: 700;
+  font-size: 33px;
+  color: #111927;
+}
+
+.arrow_funds {
+  display: flex;
+  align-items: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  margin-left: 20px;
+  gap: 40px;
+  color: #000000e3;
+}
+
+.arrow_funds h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.arrow_funds h3 p {
+  margin-top: 5px;
+}
+
+.transactions {
+  margin-top: 50px;
+  margin-left: 30px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 430px;
+}
+
+.mini_t {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.mini_t .img {
+  color: green;
+  font-size: 30px;
+}
+
+.mini_t .buy_btc h4 {
+  font-weight: 500;
+  
+}
+
+.mini_t .buy_btc h5 {
+  font-weight: 400;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* mini_t2 */
+
+.mini_t2 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.mini_t2 .img {
+  color: red;
+  font-size: 30px;
+}
+
+.mini_t2 .sell_btc h4 {
+  font-weight: 500;
+  
+}
+
+.mini_t2 .sell_btc h5 {
+  font-weight: 400;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.btn_see {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.btn_see .icon {
+  margin-top: 5px;
+}
+
+.box2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.box2 .green_btc {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.box2 .red_btc {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.footer_main {
+  display: flex;
+  align-items: center;
+}
+
+.upgrade {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-left: 20px;
+}
+
+.upgrade h3 {
+  font-weight: 700;
+  color: #111927;
+  margin-top: 22px;
+}
+
+.upgrade h4 {
+  width: 300px;
+  font-weight: 400;
+  color: #111927;
+  margin-top: 16px;
+}
+
+.upgrade button {
+  width: 100px;
+  height: 40px;
+  background-color: #6366F1;
+  color: #fff;
+  border-radius: 12px;
+  border: none;
+  margin-top: 15px;
+}
+
+

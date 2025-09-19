@@ -1,0 +1,162 @@
+.basic_details {
+  display: flex;
+  align-items: baseline;
+  gap: 30px;
+}
+
+.basic_details .detail {
+  width: 40%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  padding: 20px 20px;
+  box-shadow: 0px 0px 0px 1px #0000000e;
+  border-radius: 20px;
+}
+
+.basic_details .detail h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+  margin-bottom: 16px;
+}
+
+.basic_details .detail .text_h4 {
+  margin-bottom: 14px;
+}
+
+.basic_details .detail .text_h4 h4 {
+  font-weight: 500;
+}
+
+.basic_details .detail .text_h4 p {
+  color: #6C737F;
+}
+
+.reset_p h4 {
+  margin-bottom: 15px;
+  margin-top: 30px;
+}
+
+.basic_details .payment {
+  width: 40%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  padding: 20px 20px;
+  box-shadow: 0px 0px 0px 1px #0000000e;
+  border-radius: 20px;
+}
+
+.basic_details .payment h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+  margin-bottom: 16px;
+}
+
+.basic_details .payment .card_h4 h4 {
+  font-weight: 500;
+}
+
+.basic_details .payment .card_h4 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.basic_details .payment .card_h4 p {
+  color: #6C737F;
+}
+
+.basic_details .payment .buttons .create_button {
+  border: 1px solid #6366F180;
+  background-color: transparent;
+  color: #6366F1;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.basic_details .payment .buttons .send_button {
+  border: none;
+  background-color: transparent;
+  color: #6366F1;
+  font-weight: 600;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.payment .emails {
+  margin-top: 50px;
+}
+
+
+.payment .emails h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+  margin-bottom: 16px;
+}
+
+.payment .emails .select select {
+  padding: 10px 40px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+}
+
+.payment .emails button {
+  padding: 10px 30px;
+  border-radius: 12px;
+  background-color: #6366F1;
+  border: none;
+  color: #fff;
+  margin-top: 16px;
+}
+
+.type_date {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+
+.type_date .mail h3 {
+  font-weight: 700;
+  font-size: 12px;
+  color: #2F3746;
+}
+
+.type_date .mail h4 {
+  font-weight: 600;
+  font-size: 12px;
+  color: #2F3746;
+  margin-top: 15px;
+}
+
+.type_date .date h3 {
+  font-weight: 700;
+  font-size: 12px;
+  color: #2F3746;
+}
+
+.type_date .date h4 {
+  font-weight: 600;
+  font-size: 12px;
+  color: #2F3746;
+  margin-top: 15px
+}
+
+.data h3 {
+  font-weight: 700;
+  font-size: 12px;
+  color: #2F3746;
+  margin-top: 30px;
+}
+
+.data button {
+  padding: 10px 30px;
+  border: 1px solid #F0443880;
+  border-radius: 12px;
+  background-color: transparent;
+  color: #F04438;
+  margin-bottom: 15px;
+}

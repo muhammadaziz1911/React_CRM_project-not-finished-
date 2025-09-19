@@ -1,0 +1,331 @@
+
+
+.account_billing {
+  margin-top: 25px;
+}
+
+.account_billing p {
+  color: #6C737F;
+  font-size: 16px;
+}
+
+.startup_main {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.startup_box {
+  width: 33%;
+  height: 150px;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.startup_box:hover {
+  border: 1px solid #6366F1;
+}
+
+.h4_p {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 5px;
+}
+
+.h4_p h4 {
+  font-weight: 500;
+  font-size: 28px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.startup_main h3 {
+  font-weight: 600;
+  font-size: 14px;
+  color: #111927;
+  margin-top: 8px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* 1 */
+
+.h4_p1 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 5px;
+}
+
+.h4_p1 h4 {
+  font-weight: 500;
+  font-size: 28px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.startup_box2 {
+  width: 33%;
+  height: 150px;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-left: 20px;
+  border: 1px solid #6366F1;
+}
+
+
+
+/* 2 */
+
+.h4_p2 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 5px;
+}
+
+.h4_p2 h4 {
+  font-weight: 500;
+  font-size: 28px;
+  color: #111927;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.startup_box3 {
+  width: 33%;
+  height: 150px;
+  border-radius: 20px;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+
+.startup_box3:hover {
+  border: 1px solid #6366F1;
+}
+
+.using_h4 {
+  font-weight: 500;
+  font-size: 12px;
+  color: #6366F1;
+  margin-top: -20px;
+  margin-left: 180px;
+  cursor: pointer;
+}
+
+.billing_details {
+  margin-top: 70px;
+}
+
+.billing_details .header_d {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.billing_details .header_d h2 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #111927;
+}
+
+.billing_btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background-color: #fff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  cursor: pointer;
+}
+
+.billing_btn .icon {
+  margin-top: 5px;
+}
+
+.table_panel {
+  margin-top: 30px;
+  display: flex;
+  align-items: baseline;
+  flex-direction: column;
+  gap: 18px;
+  margin-left: 15px;
+}
+
+.table_panel .line1 {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.table_panel .line1 h3 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #111927;
+}
+
+/* line2 */
+
+.table_panel .line2 {
+  display: flex;
+  align-items: center;
+  gap: 95px;
+}
+
+.table_panel .line2 h3 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #111927;
+}
+
+/* line3 */
+
+.table_panel .line3 {
+  display: flex;
+  align-items: center;
+  gap: 130px;
+}
+
+.table_panel .line3 h3 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #111927;
+}
+
+/* line4 */
+
+
+.table_panel .line4 {
+  display: flex;
+  align-items: center;
+  gap: 68px;
+}
+
+.table_panel .line4 h3 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #111927;
+}
+
+.text_btn {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text_btn p span {
+  color: #6366F1;
+  cursor: pointer;
+}
+
+.text_btn button {
+  width: 131px;
+  height: 40px;
+  background-color: #6366F1;
+  border-radius: 12px;
+  border: none;
+  color: #fff;
+  position: relative;
+  top: 80px;
+  cursor: pointer;
+}
+
+.invoice_history {
+  margin-top: 120px;
+}
+
+.invoice_history p {
+  font-size: 14px;
+}
+
+.data_total .data_h3 {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  gap: 300px;
+}
+
+.data_total .data_h3 h3 {
+  font-weight: 600;
+  font-size: 12px;
+  color: #2F3746;
+}
+
+.table_text {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 580px;
+}
+
+.table_text .jan_usd {
+  display: flex;
+  align-items: center;
+  gap: 255px;
+}
+
+.table_text .jan_usd h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #111927;
+}
+
+.table_text .link_voice p {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* table2 */
+
+.table_text2 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 578px;
+}
+
+.table_text2 .jan_usd {
+  display: flex;
+  align-items: center;
+  gap: 252px;
+}
+
+.table_text2 .jan_usd h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #111927;
+}
+
+.table_text2 .link_voice p {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* text3 */
+
+
+.table_text3 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 578px;
+}
+
+.table_text3 .jan_usd {
+  display: flex;
+  align-items: center;
+  gap: 250px;
+}
+
+.table_text3 .jan_usd h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #111927;
+}
+
+.table_text3 .link_voice p {
+  text-decoration: underline;
+  cursor: pointer;
+}

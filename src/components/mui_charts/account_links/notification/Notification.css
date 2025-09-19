@@ -1,0 +1,87 @@
+
+.container {
+  overflow: hidden;
+}
+
+.notification .email {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* gap: 340px; */
+}
+
+.notification .email .email_h2 h2 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.notification .email .product_updates h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.notification .email .product_updates h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-top: 5px;
+  
+}
+
+
+
+/*  */
+
+
+.notification .security_updates {
+  display: flex;
+  align-items: center;
+  margin-left: 36%;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.notification .security_updates .update_h h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.notification .security_updates .update_h h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-top: 5px;
+}
+
+/*  <<<===>>> */
+
+.notification .email2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   margin-top: 50px;
+  /* gap: 340px; */
+}
+
+.notification .email2 .email_h2 h2 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.notification .email2 .product_updates h3 {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111927;
+}
+
+.notification .email2 .product_updates h4 {
+  font-weight: 400;
+  font-size: 14px;
+  color: #6C737F;
+  margin-top: 5px;
+  
+}
